@@ -1,0 +1,364 @@
+[
+  {
+    "action": "start_25pct",
+    "day": 1,
+    "drift": false,
+    "far": 62,
+    "n": 300,
+    "next": "canary",
+    "phase": "shadow",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0578
+    },
+    "v2": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0584
+    }
+  },
+  {
+    "action": "observe",
+    "day": 2,
+    "drift": false,
+    "far": 63,
+    "n": 300,
+    "next": "canary",
+    "phase": "canary",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 226,
+      "p95": 0.0478
+    },
+    "v2": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 74,
+      "p95": 0.0557
+    }
+  },
+  {
+    "action": "observe",
+    "day": 3,
+    "drift": false,
+    "far": 50,
+    "n": 300,
+    "next": "canary",
+    "phase": "canary",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 223,
+      "p95": 0.0565
+    },
+    "v2": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 77,
+      "p95": 0.0586
+    }
+  },
+  {
+    "action": "audit_inputs",
+    "day": 4,
+    "drift": true,
+    "far": 300,
+    "n": 300,
+    "next": "canary",
+    "phase": "canary",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 213,
+      "p95": 0.0498
+    },
+    "v2": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 87,
+      "p95": 0.044
+    }
+  },
+  {
+    "action": "audit_inputs",
+    "day": 5,
+    "drift": true,
+    "far": 300,
+    "n": 300,
+    "next": "canary",
+    "phase": "canary",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 228,
+      "p95": 0.0674
+    },
+    "v2": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 72,
+      "p95": 0.0534
+    }
+  },
+  {
+    "action": "rollback",
+    "day": 6,
+    "drift": false,
+    "far": 52,
+    "n": 300,
+    "next": "restored",
+    "phase": "canary",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 212,
+      "p95": 0.0526
+    },
+    "v2": {
+      "decision": "rollback",
+      "errors": 88,
+      "missing": 88,
+      "n": 88,
+      "p95": 0.0024
+    }
+  },
+  {
+    "action": "observe",
+    "day": 7,
+    "drift": false,
+    "far": 50,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0449
+    }
+  },
+  {
+    "action": "observe",
+    "day": 8,
+    "drift": false,
+    "far": 54,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0541
+    }
+  },
+  {
+    "action": "observe",
+    "day": 9,
+    "drift": false,
+    "far": 63,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0513
+    }
+  },
+  {
+    "action": "observe",
+    "day": 10,
+    "drift": false,
+    "far": 67,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0566
+    }
+  },
+  {
+    "action": "observe",
+    "day": 11,
+    "drift": false,
+    "far": 78,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0475
+    }
+  },
+  {
+    "action": "observe",
+    "day": 12,
+    "drift": false,
+    "far": 60,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0453
+    }
+  },
+  {
+    "action": "observe",
+    "day": 13,
+    "drift": false,
+    "far": 61,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0499
+    }
+  },
+  {
+    "action": "observe",
+    "day": 14,
+    "drift": false,
+    "far": 64,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0724
+    }
+  },
+  {
+    "action": "observe",
+    "day": 15,
+    "drift": false,
+    "far": 52,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.064
+    }
+  },
+  {
+    "action": "observe",
+    "day": 16,
+    "drift": false,
+    "far": 66,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0571
+    }
+  },
+  {
+    "action": "observe",
+    "day": 17,
+    "drift": false,
+    "far": 59,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0352
+    }
+  },
+  {
+    "action": "observe",
+    "day": 18,
+    "drift": false,
+    "far": 59,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0488
+    }
+  },
+  {
+    "action": "observe",
+    "day": 19,
+    "drift": false,
+    "far": 64,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0589
+    }
+  },
+  {
+    "action": "observe",
+    "day": 20,
+    "drift": false,
+    "far": 64,
+    "n": 300,
+    "next": "restored",
+    "phase": "restored",
+    "v1": {
+      "decision": "pass",
+      "errors": 0,
+      "missing": 0,
+      "n": 300,
+      "p95": 0.0495
+    }
+  }
+]

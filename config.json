@@ -1,0 +1,7 @@
+{
+  "seed": 2026, "daily": 300, "distance_uniform": [0,1000], "load_uniform": [0,1],
+  "rain_probability": 0.3, "noise_sd": 3, "horizon_hours": 169,
+  "period_days": {"train":36,"valid":16,"cal":16,"test":22,"stream":20,"update_cal":16,"update_eval":16},
+  "far":800, "busy":0.8, "resamples":2000, "qps":20, "p95_ms":100,
+  "max_mae":3, "min_coverage":0.87, "max_width":12, "min_gain":0.05
+}

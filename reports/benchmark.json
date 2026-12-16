@@ -1,0 +1,104 @@
+{
+  "v1": {
+    "bytes": 662,
+    "cpu": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+    "errors": 0,
+    "heap_bytes": 1724,
+    "http": {
+      "median_ms": 1.5068999491631985,
+      "p95_ms": 1.877599861472845
+    },
+    "model": {
+      "median_ms": 0.0006,
+      "p95_ms": 0.0007
+    },
+    "os": "Windows-11-10.0.26200-SP0",
+    "peak_load_bytes": 9466,
+    "python": "3.12.10",
+    "quality": {
+      "coverage": 0.8933333333333333,
+      "covered": 2144,
+      "late": 1163,
+      "late_mean": 2.3338069430521577,
+      "mae": 2.38378322660418,
+      "n": 2400,
+      "rain": 721,
+      "shortfall": 1.1309239478206914,
+      "width": 9.602275198799603
+    },
+    "runs": [
+      {
+        "completed": 40,
+        "errors": 0,
+        "median_ms": 1.4955000951886177,
+        "p95_ms": 1.877599861472845,
+        "seconds": 1.9515064000152051
+      },
+      {
+        "completed": 40,
+        "errors": 0,
+        "median_ms": 1.534800510853529,
+        "p95_ms": 2.0038001239299774,
+        "seconds": 1.9516023001633584
+      },
+      {
+        "completed": 40,
+        "errors": 0,
+        "median_ms": 1.4857999049127102,
+        "p95_ms": 1.7797998152673244,
+        "seconds": 1.9514966998249292
+      }
+    ]
+  },
+  "v2": {
+    "bytes": 663,
+    "cpu": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+    "errors": 0,
+    "heap_bytes": 1722,
+    "http": {
+      "median_ms": 1.5126001089811325,
+      "p95_ms": 1.9426997750997543
+    },
+    "model": {
+      "median_ms": 0.0005,
+      "p95_ms": 0.0006
+    },
+    "os": "Windows-11-10.0.26200-SP0",
+    "peak_load_bytes": 9467,
+    "python": "3.12.10",
+    "quality": {
+      "coverage": 0.8933333333333333,
+      "covered": 2144,
+      "late": 1163,
+      "late_mean": 2.333806943052158,
+      "mae": 2.38378322660418,
+      "n": 2400,
+      "rain": 721,
+      "shortfall": 1.1309239478206916,
+      "width": 9.602275198799603
+    },
+    "runs": [
+      {
+        "completed": 40,
+        "errors": 0,
+        "median_ms": 1.5151998959481716,
+        "p95_ms": 2.0167003385722637,
+        "seconds": 1.9518467001616955
+      },
+      {
+        "completed": 40,
+        "errors": 0,
+        "median_ms": 1.5064999461174011,
+        "p95_ms": 1.8857000395655632,
+        "seconds": 1.9517886000685394
+      },
+      {
+        "completed": 40,
+        "errors": 0,
+        "median_ms": 1.5064999461174011,
+        "p95_ms": 1.9113998860120773,
+        "seconds": 1.9516977998428047
+      }
+    ]
+  }
+}

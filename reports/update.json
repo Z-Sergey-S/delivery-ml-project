@@ -1,0 +1,68 @@
+{
+  "accepted": false,
+  "active": "v1",
+  "candidate": {
+    "bytes": 830,
+    "cpu": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+    "errors": 0,
+    "heap_bytes": 2032,
+    "http": {
+      "median_ms": 1.509899739176035,
+      "p95_ms": 1.8735993653535843
+    },
+    "model": {
+      "median_ms": 0.0006,
+      "p95_ms": 0.0007
+    },
+    "os": "Windows-11-10.0.26200-SP0",
+    "peak_load_bytes": 9634,
+    "python": "3.12.10",
+    "quality": {
+      "coverage": 0.9154166666666667,
+      "covered": 2197,
+      "late": 1217,
+      "late_mean": 2.3628968153347727,
+      "mae": 2.340058796125451,
+      "n": 2400,
+      "rain": 728,
+      "shortfall": 1.1981855934426744,
+      "width": 10.087910458276305
+    },
+    "runs": [
+      {
+        "completed": 40,
+        "errors": 0,
+        "median_ms": 1.545799896121025,
+        "p95_ms": 1.764499582350254,
+        "seconds": 1.951452299952507
+      },
+      {
+        "completed": 40,
+        "errors": 0,
+        "median_ms": 1.509899739176035,
+        "p95_ms": 1.7938995733857155,
+        "seconds": 1.9515952998772264
+      },
+      {
+        "completed": 40,
+        "errors": 0,
+        "median_ms": 1.5032999217510223,
+        "p95_ms": 1.8894001841545105,
+        "seconds": 1.951623400207609
+      }
+    ]
+  },
+  "old": {
+    "coverage": 0.89875,
+    "covered": 2157,
+    "late": 1210,
+    "late_mean": 2.343514132179764,
+    "mae": 2.340094717199277,
+    "n": 2400,
+    "rain": 728,
+    "shortfall": 1.1815217083072975,
+    "width": 9.602275198799603
+  },
+  "recent": 3600,
+  "train": 16800
+}

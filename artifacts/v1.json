@@ -1,0 +1,25 @@
+{
+  "code": "b64ddb5030fedc9148511bfbbce74e5eb70fb429447f1a158a40c95a694002f2",
+  "coef": [
+    11.96704978169976,
+    40.16181470997304,
+    17.93558044368414,
+    6.026883987019412
+  ],
+  "data": {
+    "cal": "e085358eb43101b7e5f011128f0b896498d0986c282170cfaea0d7ee11f58330",
+    "train": "9507c462532937b27340ff41933f8a88c4bd3164870754b882c885e279c0d320",
+    "valid": "6066068c5c830bdcacfdba4d5f0408d1e6a9a17263899d51bb7fa2a5eadead1d"
+  },
+  "degree": 1,
+  "fallback": 0.4945213512304068,
+  "mode": "full",
+  "radius": 4.801137599399802,
+  "schema": [
+    "km",
+    "load",
+    "rain"
+  ],
+  "transform": "km/1000, load, weather==rain",
+  "version": "v1"
+}
